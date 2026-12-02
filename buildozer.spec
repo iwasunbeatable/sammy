@@ -17,7 +17,7 @@ android.minapi = 24
 android.archs = arm64-v8a
 android.accept_sdk_license = True
 p4a.branch = develop
+p4a.local_recipes = /home/runner/work/sammy/sammy/recipes
 
 [buildozer]
 log_level = 2
-p4a.local_recipes = /home/runner/work/sammy/sammy/recipes
