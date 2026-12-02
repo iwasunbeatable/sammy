@@ -20,3 +20,4 @@ p4a.branch = develop
 
 [buildozer]
 log_level = 2
+p4a.local_recipes = /home/runner/work/sammy/sammy/recipes
