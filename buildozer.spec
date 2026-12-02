@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,json,txt
 version = 3.0
 
-requirements = python3,kivy,rust,requests,pydantic==2.12.2,pydantic-core==2.41.4,pycryptodomex,pillow,pyopenssl,openssl,libffi,numpy,imageio,moviepy,instagrapi==2.18.20
+requirements = python3,kivy,rust,requests,pydantic==2.12.2,pydantic-core==2.41.4,pycryptodome,pillow,pyopenssl,openssl,libffi,numpy,imageio,moviepy,instagrapi==2.18.20
 
 orientation = portrait
 fullscreen = 0
