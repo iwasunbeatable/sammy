@@ -11,3 +11,6 @@ class PycryptodomexRecipe(PyProjectRecipe):
         env = super().get_recipe_env(arch, **kwargs)
         env["CFLAGS"] = env.get("CFLAGS", "") + " -Wno-error"
         return env
+
+
+recipe = PycryptodomexRecipe()
